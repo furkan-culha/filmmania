@@ -1,70 +1,117 @@
-#  Filmania
+# 🎬 Filmania
 
-Milyonlarca film, dizi ve aktörü keşfedebileceğiniz modern bir web uygulaması.
+## 📌 Proje Hakkında
 
-##  Ekran Görüntüsü
+**Filmania**, kullanıcıların milyonlarca film, dizi ve aktörü keşfedebileceği modern bir web uygulamasıdır.
 
-![](./filmmania.gif)
+React ve Node.js teknolojileri kullanılarak geliştirilen proje, film ve dizi içeriklerini arama, aktörlerin filmografilerini inceleme ve yeni içerikler oluşturma imkânı sunar. Modern arayüzü, responsive tasarımı ve dinamik veri yönetimiyle kullanıcı dostu bir keşif deneyimi hedefler.
 
-##  İçindekiler
+---
 
-- [Özellikler](#özellikler)
-- [Ekran Görüntüsü](#ekran-görüntüsü)
-- [Kullanılan Teknolojiler](#kullanılan-teknolojiler)
-- [Kurulum](#kurulum)
-  - [Frontend](#frontend-kurulumu)
-  - [Backend](#backend-kurulumu)
-- [Proje Yapısı](#proje-yapısı)
-- [Katkıda Bulunma](#katkıda-bulunma)
-- [Lisans](#lisans)
+## 📸 Ekran Görüntüsü
 
-##  Özellikler
+![Filmania Demo](./filmmania.gif)
 
-- **Film & Dizi Arama:** İsim üzerinden film, dizi ve aktör arama.
-- **Aktör Keşfi:** Aktörlerin filmografilerine göz atma.
-- **Film Oluşturma:** "+ Film Oluştur" butonu ile yeni içerik ekleme.
-- **Modern Arayüz:** Gradient tasarım ve responsive kart yapısı ile şık bir kullanıcı deneyimi.
-- **Popüler İçerik Vitrin:** Anasayfada öne çıkan film posterleri.
+## ✨ Öne Çıkan Özellikler
 
+- **Film ve Dizi Arama:** İsim üzerinden film, dizi ve aktör arama.
+- **Aktör Keşfi:** Oyuncuların filmografilerini inceleme.
+- **Film Oluşturma:** "+ Film Oluştur" özelliğiyle yeni içerikler ekleme.
+- **Popüler İçerikler:** Ana sayfada öne çıkan film ve dizi posterlerini görüntüleme.
+- **Modern Arayüz:** Gradient tasarım anlayışı ve modern içerik kartları.
+- **Responsive Tasarım:** Farklı ekran boyutlarına uyum sağlayan kullanıcı arayüzü.
+- **Sayfa Yönlendirme:** React Router DOM ile uygulama içi navigasyon.
+- **Bildirim Sistemi:** React Toastify ile kullanıcıya işlem bildirimleri sunma.
+- **Veri Yönetimi:** TanStack Query ile sunucu verilerini yönetme ve önbellekleme.
 
+## 🛠️ Kullanılan Teknolojiler
 
-##  Kullanılan Teknolojiler
+| Teknoloji | Kullanım Amacı |
+|---|---|
+| React 19 | Kullanıcı arayüzü geliştirme |
+| Vite | Geliştirme sunucusu ve build aracı |
+| React Router DOM 7 | Sayfa yönlendirme ve navigasyon |
+| TanStack Query | Sunucu verilerinin yönetimi ve önbellekleme |
+| Tailwind CSS 4 | Stil yönetimi ve responsive tasarım |
+| Axios | HTTP istekleri ve API iletişimi |
+| Lucide React | İkon bileşenleri |
+| React Toastify | Bildirim ve kullanıcı geri bildirimleri |
+| Node.js | Backend çalışma ortamı |
+| Express.js (varsa) | REST API geliştirme |
+| CORS | Farklı kaynaklar arasında API erişimi |
+| Nodemon | Geliştirme sırasında sunucuyu otomatik yeniden başlatma |
 
-### Frontend
+## 🧱 Teknoloji Mimarisi
 
-- [React 19](https://react.dev/)
-- [React Router DOM 7](https://reactrouter.com/)
-- [TanStack Query](https://tanstack.com/query)
-- [Tailwind CSS 4](https://tailwindcss.com/)
-- [Axios](https://axios-http.com/)
-- [Lucide React](https://lucide.dev/) (ikonlar)
-- [React Toastify](https://fkhadra.github.io/react-toastify/) (bildirimler)
-- [Vite](https://vitejs.dev/) (build aracı)
+Proje, frontend ve backend katmanlarının birbirinden ayrıldığı full-stack mimari yaklaşımıyla geliştirilmiştir.
 
-### Backend
+- **Frontend:** React 19, Vite
+- **Styling:** Tailwind CSS 4
+- **Routing:** React Router DOM 7
+- **Data Management:** TanStack Query
+- **HTTP Client:** Axios
+- **Backend:** Node.js
+- **API Framework:** Express.js (kullanılmışsa)
+- **Middleware:** CORS
+- **Development Tool:** Nodemon
 
-- [Node.js](https://nodejs.org/)
-- [Express](https://expressjs.com/) *(bağımlılıklara ekleyin, gerekliyse)*
-- [CORS](https://www.npmjs.com/package/cors)
-- [Nodemon](https://nodemon.io/) (geliştirme ortamı)
+Frontend, Axios aracılığıyla backend API ile iletişim kurarak film, dizi ve aktör verilerini işler ve kullanıcıya sunar.
 
-##  Kurulum
+## 📂 Proje Yapısı
 
-Projeyi yerel makinenizde çalıştırmak için aşağıdaki adımları izleyin.
+Proje, istemci ve sunucu tarafındaki kodların ayrı klasörlerde tutulduğu modüler bir yapıya sahiptir.
 
-### Ön Gereksinimler
+```text
+filmania/
+├── frontend/             # React + Vite frontend
+│   ├── src/
+│   ├── package.json
+│   └── ...
+│
+├── backend/              # Node.js tabanlı backend
+│   ├── server.js
+│   ├── package.json
+│   └── ...
+│
+└── README.md
+```
 
-- [Node.js](https://nodejs.org/) (v18 veya üzeri önerilir)
-- npm veya yarn
+## 🎨 Tasarım Yaklaşımı
 
-### Depoyu Klonlama
+Filmania, film ve dizi keşif deneyimini ön plana çıkaran modern bir dijital içerik platformu anlayışıyla geliştirilmiştir.
+
+Tasarım sürecinde aşağıdaki unsurlara önem verilmiştir:
+
+- Film ve dizi posterlerinin görsel odaklı sunulması.
+- Gradient renk geçişleriyle modern tasarım anlayışı.
+- İçerik kartlarında düzenli ve anlaşılır yerleşim.
+- Kullanıcı dostu navigasyon yapısı.
+- Responsive tasarımla farklı cihazlara uyumluluk.
+- Lucide React ikonlarıyla sade arayüz bileşenleri.
+
+## 🚀 Kurulum ve Çalıştırma
+
+Projeyi yerel ortamında çalıştırmak için aşağıdaki adımları takip edebilirsin.
+
+### Gereksinimler
+
+- [Node.js](https://nodejs.org/) (v18 veya üzeri önerilir).
+- npm veya yarn.
+- [Git](https://git-scm.com/).
+
+### 1. Projeyi klonla
 
 ```bash
-git clone https://github.com/kullanici-adi/filmania.git
+git clone https://github.com/furkan-culha/filmania.git
+```
+
+### 2. Proje klasörüne gir
+
+```bash
 cd filmania
 ```
 
-### Frontend Kurulumu
+### 3. Frontend kurulumu
 
 ```bash
 cd frontend
@@ -72,9 +119,15 @@ npm install
 npm run dev
 ```
 
-Uygulama varsayılan olarak `http://localhost:5173` adresinde çalışacaktır.
+Frontend uygulaması varsayılan olarak aşağıdaki adreste çalışır:
 
-### Backend Kurulumu
+```text
+http://localhost:5173
+```
+
+### 4. Backend kurulumu
+
+Yeni bir terminal açarak proje ana dizinine dön ve backend klasörüne gir:
 
 ```bash
 cd backend
@@ -82,38 +135,54 @@ npm install
 npm run dev
 ```
 
-Backend sunucusu varsayılan olarak (belirttiğiniz porta göre) `http://localhost:5000` adresinde çalışacaktır.
+Backend sunucusu yapılandırılan port üzerinden çalışacaktır. Varsayılan portun `5000` olması durumunda adres:
 
-> **Not:** Backend için gerekli ortam değişkenlerini (API anahtarları vb.) içeren bir `.env` dosyası oluşturmanız gerekebilir.
-
-##  Proje Yapısı
-
-```
-filmania/
-├── frontend/          # React + Vite tabanlı istemci uygulaması
-│   ├── src/
-│   ├── package.json
-│   └── ...
-├── backend/           # Node.js tabanlı API sunucusu
-│   ├── server.js
-│   ├── package.json
-│   └── ...
-└── README.md
+```text
+http://localhost:5000
 ```
 
-##  Katkıda Bulunma
+<text color="secondary" size="sm">Not: Backend için gerekli ortam değişkenleri veya API anahtarları bulunuyorsa proje ana dizinindeki ya da ilgili klasördeki `.env` dosyasında yapılandırılmalıdır. Gerçek port ve ortam değişkenleri proje yapılandırmasına göre değişebilir.</text>
 
-Katkılarınızı bekliyoruz! Lütfen şu adımları izleyin:
+## 📝 Geliştirme Notları
 
-1. Bu depoyu fork'layın.
-2. Yeni bir dal (branch) oluşturun: `git checkout -b ozellik/yeni-ozellik`.
-3. Değişikliklerinizi commit edin: `git commit -m 'Yeni özellik eklendi'`.
-4. Dalınızı push'layın: `git push origin ozellik/yeni-ozellik`.
-5. Bir Pull Request açın.
+Filmania, film ve dizi keşif deneyimini geliştirmeye yönelik full-stack bir uygulama altyapısına sahiptir.
 
-##  Lisans
+Gelecekte değerlendirilebilecek geliştirmeler:
+
+- Kullanıcı kayıt ve giriş sistemi.
+- Favori film ve dizileri kaydetme.
+- Film ve dizilere puan verme ve yorum yapma.
+- İzleme listesi oluşturma.
+- Gelişmiş kategori ve tür filtreleme.
+- Film ve dizi detay sayfalarının geliştirilmesi.
+- İçerik yönetimi için yönetici paneli.
+- Gelişmiş aktör ve filmografi arama seçenekleri.
+
+## 🤝 Katkıda Bulunma
+
+Projeye katkıda bulunmak isteyen geliştiriciler aşağıdaki adımları takip edebilir:
+
+1. Depoyu fork'la.
+2. Yeni bir branch oluştur:
+
+   ```bash
+   git checkout -b ozellik/yeni-ozellik
+   ```
+
+3. Değişikliklerini commit et:
+
+   ```bash
+   git commit -m "Yeni özellik eklendi"
+   ```
+
+4. Branch'ini GitHub'a gönder:
+
+   ```bash
+   git push origin ozellik/yeni-ozellik
+   ```
+
+5. Pull Request oluştur.
+
+## ⚖️ Lisans
 
 Bu proje [ISC Lisansı](LICENSE) altında lisanslanmıştır.
-
-
-
